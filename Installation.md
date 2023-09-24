@@ -15,6 +15,6 @@ If Git is not installed, [click here](https://git-scm.com/) to download and inst
 To install Keerthana
 
 ```sh
-curl -s -o temp_.bat https://bit.ly/keerthana-windows && temp_.bat && del temp_.bat
+curl -s -o temp_.bat https://keerthana-bot.github.io/install/windows && temp_.bat && del temp_.bat
 ```
 
