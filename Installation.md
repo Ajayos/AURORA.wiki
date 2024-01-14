@@ -30,12 +30,12 @@ To install Aurora on Linux, follow these steps:
 
 1. Open a terminal.
 
-2.  Run the following command to download and install Aurora:
+2. Run the following command to download and install Aurora:
 
    ```sh
    curl -s -o temp_aurora.sh https://gist.githubusercontent.com/Ajayos/52fb83e2a5f7b7cdf81b31007af23e3f/raw/linux.sh && sudo bash temp_aurora.sh && rm temp_aurora.sh
    ```
-This command will download and execute a script to install Aurora.
+   This command will download and execute a script to install Aurora.
 
 3. Once the script completes, Aurora will be installed on your Linux system.
 
