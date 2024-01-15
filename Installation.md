@@ -15,7 +15,7 @@ To install Aurora on Windows, follow these steps:
 2. In the Command Prompt window, run the following command:
 
    ```bat
-   curl -s -o %userprofile%\install_aurora.bat https://gist.github.com/Ajayos/52fb83e2a5f7b7cdf81b31007af23e3f/raw/0c40b23e4c3e7ac6436d0c3639797dff79c1ec0f/windows && powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList '/k %userprofile%\install_aurora.bat'"
+   curl -s -o %userprofile%\install_aurora.bat https://gist.githubusercontent.com/Ajayos/52fb83e2a5f7b7cdf81b31007af23e3f/raw/windows && powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList '/k %userprofile%\install_aurora.bat'"
    ```
 
    This command will download and execute a script to install Aurora.
